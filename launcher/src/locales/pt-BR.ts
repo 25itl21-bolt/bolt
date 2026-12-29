@@ -1027,6 +1027,7 @@ export default {
   "Damage models": "Modelos de danos",
   "Dark screen edges": "Bordas escuras na tela",
   "Evening sky, amber to violet": "Céu do entardecer, do âmbar ao violeta",
+  "Red and black": 'Vermelho e preto',
   "Sunset": "Pôr do sol",
   "Open the project page on GTA Hub": "Abrir a página do projeto no GTA Hub",
   "{0} opens the settings in the game": "{0} abre as configurações no jogo",

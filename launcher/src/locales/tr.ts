@@ -970,6 +970,7 @@ export default {
   "Damage models": "Hasar modelleri",
   "Dark screen edges": "Ekran kenarlarını karart",
   "Evening sky, amber to violet": "Kehribardan mora akşam göğü",
+  "Red and black": 'Kırmızı ve siyah',
   "Sunset": "Gün batımı",
   "Open the project page on GTA Hub": "GTA Hub’daki proje sayfasını aç",
   "{0} opens the settings in the game": "{0} oyun içinde ayarları açar",

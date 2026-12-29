@@ -111,8 +111,8 @@
 }
 .brand .brand-mark {
   display: block;
-  width: 36px;
-  height: 36px;
+  width: 46px;
+  height: 46px;
   flex-shrink: 0;
   pointer-events: none;
   user-select: none;

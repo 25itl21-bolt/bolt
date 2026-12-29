@@ -990,6 +990,7 @@ export default {
   "Damage models of vehicles and objects.": "차량과 오브젝트의 파손 변형 모델을 켜거나 끕니다.",
   "Dark screen edges": "화면 가장자리 암부",
   "Evening sky, amber to violet": "호박색에서 보라색으로 물드는 저녁 하늘",
+  "Red and black": '빨강과 검정',
   "Sunset": "노을",
   "Open the project page on GTA Hub": "GTA Hub에서 프로젝트 페이지 열기",
   "{0} opens the settings in the game": "{0} 키로 게임에서 설정 열기",

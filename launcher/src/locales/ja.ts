@@ -926,6 +926,7 @@ export default {
   "Damage models of vehicles and objects.": "車両や物体の破損モデル。",
   "Dark screen edges": "画面端を暗くする",
   "Evening sky, amber to violet": "琥珀色から紫へ移る夕空",
+  "Red and black": '赤と黒',
   "Sunset": "夕焼け",
   "Open the project page on GTA Hub": "GTA Hub のプロジェクトページを開く",
   "{0} opens the settings in the game": "{0} でゲーム内の設定を開きます",

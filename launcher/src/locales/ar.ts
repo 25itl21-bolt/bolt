@@ -970,6 +970,7 @@ export default {
   "Damage models": "نماذج الضرر",
   "Dark screen edges": "تعتيم حواف الشاشة",
   "Evening sky, amber to violet": "سماء مسائية من الكهرماني إلى البنفسجي",
+  "Red and black": 'أحمر وأسود',
   "Sunset": "الغروب",
   "Open the project page on GTA Hub": "افتح صفحة المشروع على GTA Hub",
   "{0} opens the settings in the game": "{0} يفتح الإعدادات داخل اللعبة",

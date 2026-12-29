@@ -1000,6 +1000,7 @@ export default {
   "Damage models of vehicles and objects.": "Модели повреждений транспорта и объектов.",
   "Dark screen edges": "Тёмные края экрана",
   "Evening sky, amber to violet": "Вечернее небо от янтарного до фиолетового",
+  "Red and black": 'Красный и чёрный',
   "Sunset": "Закат",
   "Open the project page on GTA Hub": "Открыть страницу проекта на GTA Hub",
   "{0} opens the settings in the game": "{0} открывает настройки в игре",

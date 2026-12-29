@@ -997,6 +997,7 @@ export default {
   "Damage models of vehicles and objects.": "車輛和物體的損壞模型。",
   "Dark screen edges": "螢幕邊緣暗化",
   "Evening sky, amber to violet": "從琥珀色到紫色的傍晚天空",
+  "Red and black": '紅與黑',
   "Sunset": "日落",
   "Open the project page on GTA Hub": "開啟 GTA Hub 上的專案頁面",
   "{0} opens the settings in the game": "{0} 在遊戲中開啟設定",

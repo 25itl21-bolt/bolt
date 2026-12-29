@@ -992,6 +992,7 @@ export default {
   "Damage models": "Mô hình hư hại",
   "Dark screen edges": "Viền màn hình tối",
   "Evening sky, amber to violet": "Trời chiều từ hổ phách đến tím",
+  "Red and black": 'Đỏ và đen',
   "Sunset": "Hoàng hôn",
   "Open the project page on GTA Hub": "Mở trang dự án trên GTA Hub",
   "{0} opens the settings in the game": "{0} mở cài đặt trong trò chơi",
